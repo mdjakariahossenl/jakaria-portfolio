@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Md Jakaria Hossen — Professional Developer Portfolio
 
 A responsive static portfolio built with semantic HTML, CSS, and vanilla JavaScript. The public website is presentation-only: visitors can browse the portfolio but cannot change its theme, colors, layout, typography, or other appearance settings.
@@ -35,3 +36,7 @@ A static website cannot securely provide a private browser-based owner login wit
 
 ## Deploy
 Host on GitHub Pages, Netlify, or Vercel without a build step.
+=======
+# jakaria-portfolio
+My personal portfolio
+>>>>>>> 8a5749abf38f1476681408aa87470eda7c8ad8bb
